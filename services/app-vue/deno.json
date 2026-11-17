@@ -1,6 +1,0 @@
-{
-  "imports": {
-    "@shipments/types": "../api/types/index.js",
-    "@shipments/ui": "../styleguide-vue/src/components/index.ts"
-  }
-}

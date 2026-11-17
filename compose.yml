@@ -14,24 +14,23 @@ services:
     command: npm run dev
 
   app-vue:
-    image: denoland/deno:latest
+    build: ./services/app-vue
     restart: unless-stopped
-    depends_on: 
+    depends_on:
       - api
     volumes:
       - ./services/app-vue:/app
-      - ./services/api/types:/types
-      - ./services/styleguide-vue/src/components:/ui
+      - /app/node_modules
+      - ./services/api/types:/api/types
+      - ./services/styleguide-vue/src/components:/styleguide-vue/src/components
       - ./shared/css:/css
     ports:
       - 5173:5173
-    working_dir: /app
-    environment: 
+    environment:
       SHIPMENTS_CSS_PATH: /css
-      SHIPMENTS_UI_PATH: /ui
-      SHIPMENTS_TYPES_PATH: /types
+      SHIPMENTS_UI_PATH: /styleguide-vue/src/components
+      SHIPMENTS_TYPES_PATH: /api/types
       VITE_API_BASE: //localhost:8000
-    command: deno task dev
 
   styleguide-vue:
     build: ./services/styleguide-vue
@@ -58,6 +57,3 @@ services:
     command: npx vitest --browser.headless
     tty: true
     stdin_open: true
-
-volumes:
-  deno-cache:

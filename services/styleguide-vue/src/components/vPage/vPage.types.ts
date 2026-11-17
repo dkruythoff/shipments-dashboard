@@ -1,5 +1,5 @@
-import { VNode } from "vue";
-import { vNavigationProps } from "../vNavigation";
+import type { VNode } from "vue";
+import type { vNavigationProps } from "../vNavigation";
 
 export interface vPageSlots {
   default?: (() => VNode[]) | string;

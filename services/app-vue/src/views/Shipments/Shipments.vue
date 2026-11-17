@@ -31,7 +31,7 @@ const tableData = computed<vTableProps | undefined>(() => {
     { cells: Object.keys(shipments.value[0]) },
   ];
   const body: vTableProps["body"] = shipments.value.map((entry) => ({
-    cells: Object.values(entry),
+    cells: Object.values(entry).map((value) => value ?? ""),
   }));
 
   return {
