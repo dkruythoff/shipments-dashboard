@@ -9,8 +9,6 @@ A modular monorepo designed for pluggable frontend and backend services. Current
 * **api/** — A REST API delivering shipment data contracts (Port 8000).
 * **styleguide-vue/** — A Vue-based component library and isolated Storybook showcase (Port 6006).
 * **app-vue/** — A Vue SPA consuming the API contracts and styleguide modules to render the dashboard (Port 5173).
-* **styleguide-react/** — A Vue-based component library and isolated Storybook showcase (Port 6007).
-
 ## Development
 The entire ecosystem is orchestrated via Docker Compose.
 

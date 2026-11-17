@@ -28,4 +28,6 @@ Use the component generator to scaffold a new component:
 
 ## Testing
 Run the testing service: `docker compose up styleguide-vue-test-watch` 
-This service will run tests in watch mode and auto-update any visual regression screenshots. 
+This service runs the tests in watch mode. A visual change makes the
+screenshot tests fail. If the change is intended, update the screenshots:
+`docker compose run --rm styleguide-vue npm run test:update`
