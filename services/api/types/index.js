@@ -1,12 +1,13 @@
 import * as z from "zod";
 
-export const ShipmentStatusOptions = [
+export const ShipmentStatusOptions = /** @type {const} */ ([
   "pending",
   "transit",
   "delayed",
   "delivered",
-] as const;
-export type ShipmentStatus = (typeof ShipmentStatusOptions)[number];
+]);
+
+/** @typedef {(typeof ShipmentStatusOptions)[number]} ShipmentStatus */
 
 export const ShipmentSchema = z.object({
   id: z.number(),
@@ -16,4 +17,5 @@ export const ShipmentSchema = z.object({
   updatedAt: z.number().nullable(),
   createdAt: z.number(),
 });
-export type Shipment = z.infer<typeof ShipmentSchema>;
+
+/** @typedef {z.infer<typeof ShipmentSchema>} Shipment */

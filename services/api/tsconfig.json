@@ -1,5 +1,12 @@
 {
   "compilerOptions": {
-    "strict": true
-  }
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "target": "esnext",
+    "module": "nodenext",
+    "types": ["node"]
+  },
+  "exclude": ["node_modules"]
 }

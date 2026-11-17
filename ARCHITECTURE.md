@@ -13,7 +13,7 @@ React (Vite), Nuxt, possibly Next.
 
 ## Shared types
 
-Types live in `services/api/types/index.ts` and are defined as Zod models. 
+Types live in `services/api/types/index.js` and are defined as Zod models. 
 Whenever a consumer of the API needs the definitions, they can be imported from there. In the case that another backend would be added, the types should be extracted into a shared space.
 
 ## Component library as a local package

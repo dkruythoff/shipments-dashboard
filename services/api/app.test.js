@@ -1,23 +1,23 @@
-import { assertEquals } from "@std/assert";
-import { app } from "./app.ts";
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { app } from "./app.js";
 
-Deno.test("app: GET /", async () => {
-  const res = await app.request("/");
+test("app: GET /health", async () => {
+  const res = await app.request("/health");
   const body = await res.text();
 
-  assertEquals(body, "Hello Hono!");
+  assert.equal(res.status, 200);
+  assert.equal(body, "ok");
 });
 
-Deno.test("app: GET /shipments", async () => {
+test("app: GET /shipments", async () => {
   const res = await app.request("/shipments");
+  /** @type {Record<string, unknown>[]} */
   const body = await res.json();
 
-  const stripped = body.map(
-    // deno-lint-ignore no-unused-vars
-    ({ createdAt, updatedAt, ...rest }: Record<string, unknown>) => rest,
-  );
+  const stripped = body.map(({ createdAt, updatedAt, ...rest }) => rest);
 
-  assertEquals(stripped, [
+  assert.deepEqual(stripped, [
     {
       id: 1,
       origin: "Imaginary Street 43\n12345 Vaporage\nTestcountry",

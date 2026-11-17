@@ -1,14 +1,17 @@
 # Shipment dashboard: API
 
-Tiny Deno REST API to feed the dashboard.
+Tiny Node REST API to feed the dashboard.
 
 ## Stack
-- [Deno](https://deno.land)
+- [Node](https://nodejs.org), JavaScript typed with JSDoc
 - [Hono](https://hono.dev)
-- [SQLite (in-memory)](https://sqlite.org/)
+- [SQLite (in-memory)](https://sqlite.org/), through `node:sqlite`
 
 ## Tests
-`docker compose run api deno test`
+`docker compose run --rm api npm test`
+
+## Type check
+`docker compose run --rm api npm run typecheck`
 
 ## Endpoints
 

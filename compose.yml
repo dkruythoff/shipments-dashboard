@@ -6,11 +6,12 @@ services:
     user: 1000:1000
     volumes:
       - ./services/api:/app
+      - /app/node_modules
     ports:
       - 8000:8000
     environment:
       CORS_ORIGIN: http://localhost:5173
-    command: deno task dev
+    command: npm run dev
 
   app-vue:
     image: denoland/deno:latest

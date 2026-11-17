@@ -3,6 +3,7 @@
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
     "types": ["vite/client"],
+    "allowJs": true,
 
     /* Linting */
     "noUnusedLocals": true,
@@ -13,7 +14,7 @@
     "baseUrl": "./",
     "paths": {
       "@shipments/css": ["../../../shared/css"],
-      "@shipments/types": ["../api/types/index.ts"],
+      "@shipments/types": ["../api/types/index.js"],
       "@shipments/ui": ["../styleguide-vue/src/components/index.ts"]
     }
   },

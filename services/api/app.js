@@ -1,19 +1,22 @@
 import { Hono } from "hono";
 import { cors } from "hono/cors";
-import { getAll } from "./db/index.ts";
+import { logger } from "hono/logger";
+import { getAll } from "./db/index.js";
 
 export const app = new Hono();
+
+app.use(logger());
 
 app.use(
   "/*",
   cors({
-    origin: Deno.env.get("CORS_ORIGIN") || "http://localhost:5173",
+    origin: process.env.CORS_ORIGIN || "http://localhost:5173",
     allowMethods: ["GET"],
   }),
 );
 
-app.get("/", (c) => {
-  return c.text("Hello Hono!");
+app.get("/health", (c) => {
+  return c.text("ok");
 });
 
 app.get("/shipments", (c) => {

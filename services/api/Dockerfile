@@ -1,10 +1,10 @@
-FROM denoland/deno:latest
+FROM node:26-alpine
 
 WORKDIR /app
-COPY deno.json deno.lock ./
-RUN deno install
+COPY package*.json ./
+RUN npm ci
 COPY . .
 
 EXPOSE 8000
-USER deno
-CMD ["task", "dev"]
+USER node
+CMD ["npm", "run", "dev"]
