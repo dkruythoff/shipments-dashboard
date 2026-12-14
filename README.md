@@ -25,13 +25,7 @@ To boot only the core application stack without background automated testing lay
 - Docker Compose
 
 ## Roadmap
-- Set up shared CSS foundation
-- Port frontend to React
-- Add static HTML rendering to the API through content header negotiation
-- Port frontend to Nuxt
-- Keep contracts, styling, and semantics aligned across implementations
-- Experiment with Tailwind styling alongside the CSS setup
-- Stress-test abstractions with more complex workflows
+See [ROADMAP.md](ROADMAP.md).
 
 ## Contributors
 - [Darius Kruythoff](https://linkedin.com/in/dkruythoff)
