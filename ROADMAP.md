@@ -69,8 +69,7 @@ goals, ready to serve as the example for every other frontend.
 - [ ] 4. **Test strategy.** What each level of the test pyramid covers, where
       it runs and with which tools. **Decide:** the integration test setup.
 - [ ] 5. **Library cleanup.** Table API, row keys, navigation as real links
-      with an optional router hook, typed slots, strict type checking in
-      `ui-vue`. **Decide:** the table API.
+      with an optional router hook, typed slots. **Decide:** the table API.
 - [ ] 6. **API growth.** A richer data model, with filtering as the way to
       interact. The data is a display-only dummy: read-only, seeded at every
       start, with dates relative to the start time. **Decide:** login or not;

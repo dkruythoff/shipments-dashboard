@@ -11,7 +11,8 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "test": "vitest run --browser.headless",
-    "test:update": "vitest run --browser.headless -u"
+    "test:update": "vitest run --browser.headless -u",
+    "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
     "@shipments/css": "workspace:*",

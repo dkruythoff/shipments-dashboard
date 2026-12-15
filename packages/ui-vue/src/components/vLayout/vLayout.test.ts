@@ -3,7 +3,7 @@ import { expect, test } from "vitest";
 import { page } from "vitest/browser";
 import vLayout from "./vLayout.vue";
 import { defaults } from "./mocks";
-import { VNode } from "vue";
+import type { VNode } from "vue";
 
 type MockSLots = { [key: string]: (() => VNode[]) | string | undefined };
 
