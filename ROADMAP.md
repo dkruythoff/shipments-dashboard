@@ -7,7 +7,7 @@ goals.
 
 Tasks are ticked in the commit or pull request that completes them. A
 **Decide** line marks a choice still open; once made, the decision replaces
-it.
+it and gets a record in [docs/decisions](docs/decisions/README.md).
 
 ## Goals
 
