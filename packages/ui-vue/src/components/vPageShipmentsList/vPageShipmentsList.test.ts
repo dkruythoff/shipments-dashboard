@@ -5,9 +5,9 @@ import vPageShipmentsList from "./vPageShipmentsList.vue";
 import { defaults } from "./mocks";
 
 test("renders as expected", async () => {
-  await render(vPageShipmentsList, { props: defaults });
+	await render(vPageShipmentsList, { props: defaults });
 
-  await expect
-    .element(page.getByTestId("v-page-shipment-list"))
-    .toMatchScreenshot();
+	await expect
+		.element(page.getByTestId("v-page-shipment-list"))
+		.toMatchScreenshot();
 });

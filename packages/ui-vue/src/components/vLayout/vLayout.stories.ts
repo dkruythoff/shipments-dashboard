@@ -3,8 +3,8 @@ import VLayout from "./vLayout.vue";
 import * as mocks from "./mocks";
 
 const meta: Meta<typeof VLayout> = {
-  title: "v/Layout",
-  component: VLayout,
+	title: "v/Layout",
+	component: VLayout,
 };
 
 export default meta;

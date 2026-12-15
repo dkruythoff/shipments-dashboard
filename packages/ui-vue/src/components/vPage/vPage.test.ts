@@ -8,7 +8,7 @@ import { VNode } from "vue";
 type MockSLots = { [key: string]: (() => VNode[]) | string | undefined };
 
 test("renders as expected", async () => {
-  await render(vPage, { props: defaults, slots: defaultSlots as MockSLots });
+	await render(vPage, { props: defaults, slots: defaultSlots as MockSLots });
 
-  await expect.element(page.getByTestId("v-page")).toMatchScreenshot();
+	await expect.element(page.getByTestId("v-page")).toMatchScreenshot();
 });

@@ -1,34 +1,34 @@
 .c-navigation {
-  background-color: var(--color-navy-800);
-  min-height: 100%;
-  list-style: none;
+	background-color: var(--color-navy-800);
+	min-height: 100%;
+	list-style: none;
 }
 
-.c-navigation__item>* {
-  display: block;
-  height: 100%;
-  width: 100%;
-  padding-inline: 2rem;
-  padding-block: 1rem;
-  background-color: transparent;
+.c-navigation__item > * {
+	display: block;
+	height: 100%;
+	width: 100%;
+	padding-inline: 2rem;
+	padding-block: 1rem;
+	background-color: transparent;
 
-  border-width: 0 0 0 .5rem;
-  border-style: solid;
-  border-color: transparent;
+	border-width: 0 0 0 0.5rem;
+	border-style: solid;
+	border-color: transparent;
 
-  background-color: var(--color-navy-800);
-  color: var(--color-navy-100);
+	background-color: var(--color-navy-800);
+	color: var(--color-navy-100);
 
-  font-weight: 500;
-  font-size: var(--font-size-base);
-  text-align: start;
-  text-decoration: none;
+	font-weight: 500;
+	font-size: var(--font-size-base);
+	text-align: start;
+	text-decoration: none;
 }
 
-.c-navigation__item.is-active>* {
-  border-left-color: var(--color-accent);
+.c-navigation__item.is-active > * {
+	border-left-color: var(--color-accent);
 }
 
-.c-navigation__item:hover:not(.is-active)>* {
-  background-color: var(--color-navy-600);
+.c-navigation__item:hover:not(.is-active) > * {
+	background-color: var(--color-navy-600);
 }

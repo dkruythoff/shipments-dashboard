@@ -9,23 +9,23 @@ const shutdownTimeout = 10_000;
 // database opens synchronously when db/index.js loads, so there are none yet.
 
 const server = serve({ fetch: app.fetch, port }, () => {
-  console.log(`Listening on port ${port}`);
+	console.log(`Listening on port ${port}`);
 });
 
 /** @param {NodeJS.Signals} signal */
 const shutdown = (signal) => {
-  console.log(`${signal} received, shutting down`);
+	console.log(`${signal} received, shutting down`);
 
-  setTimeout(() => {
-    console.error("Shutdown timed out");
-    process.exit(1);
-  }, shutdownTimeout).unref();
+	setTimeout(() => {
+		console.error("Shutdown timed out");
+		process.exit(1);
+	}, shutdownTimeout).unref();
 
-  server.close(() => {
-    closeDatabase();
-    console.log("Shut down");
-    process.exit(0);
-  });
+	server.close(() => {
+		closeDatabase();
+		console.log("Shut down");
+		process.exit(0);
+	});
 };
 
 process.once("SIGTERM", shutdown);

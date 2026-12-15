@@ -3,8 +3,8 @@ import vHeader from "./vHeader.vue";
 import * as mocks from "./mocks";
 
 const meta: Meta<typeof vHeader> = {
-  title: "v/Header",
-  component: vHeader,
+	title: "v/Header",
+	component: vHeader,
 };
 
 export default meta;

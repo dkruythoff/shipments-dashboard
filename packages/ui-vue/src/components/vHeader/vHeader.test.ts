@@ -5,7 +5,7 @@ import vHeader from "./vHeader.vue";
 import { defaults } from "./mocks";
 
 test("renders as expected", async () => {
-  await render(vHeader, { props: defaults });
+	await render(vHeader, { props: defaults });
 
-  await expect.element(page.getByTestId("v-header")).toMatchScreenshot();
+	await expect.element(page.getByTestId("v-header")).toMatchScreenshot();
 });

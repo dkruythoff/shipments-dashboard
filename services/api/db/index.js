@@ -32,16 +32,16 @@ insert.run(origin, destination, ShipmentStatusOptions[2]);
 insert.run(origin, destination, ShipmentStatusOptions[3]);
 
 export const getAll = () => {
-  const query = database.prepare("SELECT * FROM shipments");
-  return ShipmentSchema.array().parse(query.all());
+	const query = database.prepare("SELECT * FROM shipments");
+	return ShipmentSchema.array().parse(query.all());
 };
 
 export const close = () => {
-  database.close();
+	database.close();
 };
 
 /** @param {ShipmentStatus} status */
 export const getByStatus = (status) => {
-  const query = database.prepare("SELECT * FROM shipments WHERE status = ?");
-  return ShipmentSchema.array().parse(query.all(status));
+	const query = database.prepare("SELECT * FROM shipments WHERE status = ?");
+	return ShipmentSchema.array().parse(query.all(status));
 };

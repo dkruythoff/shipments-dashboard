@@ -3,14 +3,17 @@
 Tiny Node REST API to feed the dashboard.
 
 ## Stack
+
 - [Node](https://nodejs.org), JavaScript typed with JSDoc
 - [Hono](https://hono.dev)
 - [SQLite (in-memory)](https://sqlite.org/), through `node:sqlite`
 
 ## Tests
+
 `docker compose run --rm api npm test`
 
 ## Type check
+
 `docker compose run --rm api npm run typecheck`
 
 ## Endpoints
@@ -18,6 +21,7 @@ Tiny Node REST API to feed the dashboard.
 ### /shipments
 
 #### GET response
+
 ```
 [
   {
@@ -31,6 +35,7 @@ Tiny Node REST API to feed the dashboard.
 ]
 ```
 
-Notes: 
+Notes:
+
 - createdAt is a UNIX timestamp
 - status is any of pending | transit | delayed | delivered

@@ -4,8 +4,8 @@ import VNavigation from "./vNavigation.vue";
 import * as mocks from "./mocks";
 
 const meta: Meta<typeof VNavigation> = {
-  title: "v/Navigation",
-  component: VNavigation,
+	title: "v/Navigation",
+	component: VNavigation,
 };
 
 export default meta;
