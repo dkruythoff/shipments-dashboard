@@ -5,10 +5,10 @@ defineProps<vNavigationProps>();
 </script>
 
 <template>
-	<ul class="c-navigation" v-if="nodes.length" data-testid="v-navigation">
+	<ul v-if="nodes.length" class="c-navigation" data-testid="v-navigation">
 		<li
-			:class="['c-navigation__item', { 'is-active': node.active }]"
 			v-for="node in nodes"
+			:class="['c-navigation__item', { 'is-active': node.active }]"
 		>
 			<component
 				:is="node.href ? 'a' : 'button'"

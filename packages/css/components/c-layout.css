@@ -21,7 +21,7 @@
 	}
 }
 
-@media screen and (min-width: 412.5px) {
+@media screen and (width >= 412.5px) {
 	.c-layout {
 		grid-template-columns: var(--nav-width) 1fr;
 		grid-template-rows: auto 1fr;
