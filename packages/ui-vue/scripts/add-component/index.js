@@ -73,6 +73,6 @@ paths.forEach((path) => {
 const componentsIndexPath = join(DIR_DEST, "index.ts");
 
 console.log("Appending export to ", componentsIndexPath);
-appendFileSync(componentsIndexPath, `\nexport * from "./${componentName}";`);
+appendFileSync(componentsIndexPath, `export * from "./${componentName}";\n`);
 
 console.log(`Created component '${componentName}' at ${componentDestDir}`);
