@@ -1,5 +1,5 @@
 {
-  "name": "app",
+  "name": "@shipments/app-vue",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,16 +10,18 @@
     "typecheck": "vue-tsc -b"
   },
   "dependencies": {
-    "vue": "^3.5.32",
+    "@shipments/css": "workspace:*",
+    "@shipments/ui-vue": "workspace:*",
+    "vue": "catalog:",
     "vue-router": "^5.0.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitejs/plugin-vue": "^6.0.6",
-    "@vue/tsconfig": "^0.9.1",
+    "@shipments/types": "workspace:*",
+    "@types/node": "catalog:",
+    "@vitejs/plugin-vue": "catalog:",
+    "@vue/tsconfig": "catalog:",
     "typescript": "~6.0.2",
-    "vite": "^8.0.10",
-    "vue-tsc": "^3.2.7",
-    "zod": "^4.6.7"
+    "vite": "catalog:",
+    "vue-tsc": "catalog:"
   }
 }

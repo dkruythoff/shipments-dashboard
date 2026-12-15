@@ -1,7 +1,7 @@
 import { DatabaseSync } from "node:sqlite";
-import { ShipmentSchema, ShipmentStatusOptions } from "../types/index.js";
+import { ShipmentSchema, ShipmentStatusOptions } from "@shipments/types";
 
-/** @import { ShipmentStatus } from "../types/index.js" */
+/** @import { ShipmentStatus } from "@shipments/types" */
 
 const database = new DatabaseSync(":memory:");
 

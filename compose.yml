@@ -1,59 +1,59 @@
 services:
 
   api:
-    build: ./services/api
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
     restart: unless-stopped
     user: 1000:1000
     volumes:
-      - ./services/api:/app
-      - /app/node_modules
+      - .:/repo
+      - /repo/node_modules
+      - /repo/packages/types/node_modules
+      - /repo/services/api/node_modules
     ports:
-      - 8000:8000
+      - 127.0.0.1:8000:8000
     environment:
       CORS_ORIGIN: http://localhost:5173
-    command: npm run dev
 
   app-vue:
-    build: ./services/app-vue
+    build:
+      context: .
+      dockerfile: services/app-vue/Dockerfile
     restart: unless-stopped
     depends_on:
       - api
     volumes:
-      - ./services/app-vue:/app
-      - /app/node_modules
-      - ./services/api/types:/api/types
-      - ./services/styleguide-vue/src/components:/styleguide-vue/src/components
-      - ./shared/css:/css
+      - .:/repo
+      - /repo/node_modules
+      - /repo/packages/types/node_modules
+      - /repo/packages/ui-vue/node_modules
+      - /repo/services/app-vue/node_modules
     ports:
-      - 5173:5173
+      - 127.0.0.1:5173:5173
     environment:
-      SHIPMENTS_CSS_PATH: /css
-      SHIPMENTS_UI_PATH: /styleguide-vue/src/components
-      SHIPMENTS_TYPES_PATH: /api/types
       VITE_API_BASE: //localhost:8000
 
-  styleguide-vue:
-    build: ./services/styleguide-vue
+  ui-vue:
+    build:
+      context: .
+      dockerfile: packages/ui-vue/Dockerfile
     restart: unless-stopped
     volumes:
-      - ./services/styleguide-vue:/app
-      - ./shared/css:/css
-      - /app/node_modules
+      - .:/repo
+      - /repo/node_modules
+      - /repo/packages/ui-vue/node_modules
     ports:
-      - 6006:6006
-    environment:
-      SHIPMENTS_CSS_PATH: /css
+      - 127.0.0.1:6006:6006
 
-  styleguide-vue-test-watch:
+  ui-vue-test-watch:
     build:
-      context: ./services/styleguide-vue
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: packages/ui-vue/Dockerfile
     volumes:
-      - ./services/styleguide-vue:/app
-      - ./shared/css:/css
-      - /app/node_modules
-    environment:
-      SHIPMENTS_CSS_PATH: /css
-    command: npx vitest --browser.headless
+      - .:/repo
+      - /repo/node_modules
+      - /repo/packages/ui-vue/node_modules
+    command: pnpm exec vitest --browser.headless
     tty: true
     stdin_open: true

@@ -9,15 +9,7 @@
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
-    "noFallthroughCasesInSwitch": true,
-
-    "paths": {
-      "@shipments/css": ["../../../shared/css"],
-      "@shipments/types": ["../api/types/index.js"],
-      "@shipments/ui": ["../styleguide-vue/src/components/index.ts"],
-      "vue": ["./node_modules/vue"],
-      "zod": ["./node_modules/zod"]
-    }
+    "noFallthroughCasesInSwitch": true
   },
   "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.vue"]
 }

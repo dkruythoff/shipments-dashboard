@@ -31,24 +31,24 @@ it.
 The Vue frontend, the API and the shared packages, complete against the
 goals, ready to serve as the example for every other frontend.
 
-- [ ] 1. **Workspace.** One pnpm workspace instead of three separate
+- [x] 1. **Workspace.** One pnpm workspace instead of three separate
 	packages.
-	- [ ] Imported code moves to `packages/`; `services/` keeps what runs:
+	- [x] Imported code moves to `packages/`; `services/` keeps what runs:
 		- `shared/css` → `packages/css` (`@shipments/css`)
 		- `services/api/types` → `packages/types` (`@shipments/types`)
 		- `services/styleguide-vue` → `packages/ui-vue` (`@shipments/ui-vue`,
 			still runs Storybook)
 		- the app is renamed `@shipments/app-vue`
-	- [ ] Root `package.json` (private, `packageManager`, `test` and
+	- [x] Root `package.json` (private, `packageManager`, `test` and
 		`typecheck` across all packages), `pnpm-workspace.yaml` with a catalog
 		for shared versions, one `pnpm-lock.yaml` replacing the three
 		`package-lock.json` files, a root `.dockerignore`.
-	- [ ] Packages depend on each other through `workspace:*`;
+	- [x] Packages depend on each other through `workspace:*`;
 		`@shipments/types` declares its own `zod`. Removed: Vite aliases,
 		`paths` entries, `SHIPMENTS_*_PATH` variables, extra mounts.
-	- [ ] TypeScript stays on 6 in the Vue packages and on 7 in the API, until
+	- [x] TypeScript stays on 6 in the Vue packages and on 7 in the API, until
 		`vue-tsc` is confirmed on 7.
-	- [ ] Docker: images build from the repo root and install with
+	- [x] Docker: images build from the repo root and install with
 		`pnpm install --frozen-lockfile --filter`, behind a BuildKit cache
 		mount. Compose mounts the repo with a volume per `node_modules`.
 		Storybook runs as a non-root user. Compose services renamed `ui-vue`

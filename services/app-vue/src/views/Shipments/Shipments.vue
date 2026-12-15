@@ -5,7 +5,7 @@ import {
   type vNavigationProps,
   type vPageShipmentsListProps,
   type vTableProps,
-} from "@shipments/ui";
+} from "@shipments/ui-vue";
 import * as api from "../../api";
 import { useRouter } from "vue-router";
 import type { Shipment } from "@shipments/types";

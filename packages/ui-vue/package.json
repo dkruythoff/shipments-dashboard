@@ -1,5 +1,5 @@
 {
-  "name": "@shipments/ui",
+  "name": "@shipments/ui-vue",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -14,21 +14,22 @@
     "test:update": "vitest run --browser.headless -u"
   },
   "dependencies": {
-    "vue": "^3.5.32"
+    "@shipments/css": "workspace:*",
+    "vue": "catalog:"
   },
   "devDependencies": {
     "@storybook/vue3-vite": "^10.4.0",
-    "@types/node": "^24.12.2",
-    "@vitejs/plugin-vue": "^6.0.7",
+    "@types/node": "catalog:",
+    "@vitejs/plugin-vue": "catalog:",
     "@vitest/browser": "^4.1.6",
     "@vitest/browser-playwright": "^4.1.6",
-    "@vue/tsconfig": "^0.9.1",
-    "playwright": "^1.60.0",
+    "@vue/tsconfig": "catalog:",
+    "playwright": "1.60.0",
     "storybook": "^10.4.0",
     "typescript": "~6.0.2",
-    "vite": "^8.0.10",
+    "vite": "catalog:",
     "vitest": "^4.1.6",
     "vitest-browser-vue": "^2.1.0",
-    "vue-tsc": "^3.2.7"
+    "vue-tsc": "catalog:"
   }
 }

@@ -1,0 +1,7 @@
+{
+  "name": "@shipments/css",
+  "private": true,
+  "exports": {
+    ".": "./index.css"
+  }
+}

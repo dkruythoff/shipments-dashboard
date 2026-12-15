@@ -1,0 +1,11 @@
+{
+  "name": "@shipments/types",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  }
+}

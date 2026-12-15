@@ -1,0 +1,19 @@
+packages:
+  - packages/*
+  - services/*
+
+# Versions shared by several packages. TypeScript stays per package: 6 in the
+# Vue packages, 7 in the API, until vue-tsc is confirmed on 7.
+catalog:
+  "@types/node": ^26.6.6
+  "@vitejs/plugin-vue": ^6.0.7
+  "@vue/tsconfig": ^0.9.1
+  vite: ^8.0.10
+  vue: ^3.5.32
+  vue-tsc: ^3.2.7
+  zod: ^4.6.7
+
+# Dependency build scripts, reviewed one by one. esbuild's script only checks
+# and links its platform binary, which esbuild also finds without it.
+allowBuilds:
+  esbuild: false
