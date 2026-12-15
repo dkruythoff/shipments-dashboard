@@ -1,19 +1,18 @@
 import { serve } from "@hono/node-server";
-import { app } from "./app.js";
-import { close as closeDatabase } from "./db/index.js";
+import { app } from "./app.ts";
+import { close as closeDatabase } from "./db/index.ts";
 
 const port = 8000;
 const shutdownTimeout = 10_000;
 
 // Startup: await external connections here, before serve(). The in-memory
-// database opens synchronously when db/index.js loads, so there are none yet.
+// database opens synchronously when db/index.ts loads, so there are none yet.
 
 const server = serve({ fetch: app.fetch, port }, () => {
 	console.log(`Listening on port ${port}`);
 });
 
-/** @param {NodeJS.Signals} signal */
-const shutdown = (signal) => {
+const shutdown = (signal: NodeJS.Signals) => {
 	console.log(`${signal} received, shutting down`);
 
 	setTimeout(() => {

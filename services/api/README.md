@@ -4,7 +4,8 @@ Tiny Node REST API to feed the dashboard.
 
 ## Stack
 
-- [Node](https://nodejs.org), JavaScript typed with JSDoc
+- [Node](https://nodejs.org), TypeScript run directly through Node's type
+  stripping (no build step)
 - [Hono](https://hono.dev)
 - [SQLite (in-memory)](https://sqlite.org/), through `node:sqlite`
 

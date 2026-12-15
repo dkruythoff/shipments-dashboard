@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { app } from "./app.js";
+import { app } from "./app.ts";
 
 test("app: GET /health", async () => {
 	const res = await app.request("/health");
@@ -12,8 +12,7 @@ test("app: GET /health", async () => {
 
 test("app: GET /shipments", async () => {
 	const res = await app.request("/shipments");
-	/** @type {Record<string, unknown>[]} */
-	const body = await res.json();
+	const body: Record<string, unknown>[] = await res.json();
 
 	const stripped = body.map(({ createdAt, updatedAt, ...rest }) => rest);
 

@@ -1,7 +1,7 @@
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { logger } from "hono/logger";
-import { getAll } from "./db/index.js";
+import { getAll } from "./db/index.ts";
 
 export const app = new Hono();
 

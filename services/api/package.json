@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch main.js",
-    "start": "node main.js",
+    "dev": "node --watch main.ts",
+    "start": "node main.ts",
     "test": "node --test",
     "typecheck": "tsc"
   },

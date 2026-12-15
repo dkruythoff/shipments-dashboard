@@ -3,9 +3,15 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./index.js"
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc"
   },
   "dependencies": {
     "zod": "catalog:"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
   }
 }

@@ -1,7 +1,9 @@
 import { DatabaseSync } from "node:sqlite";
-import { ShipmentSchema, ShipmentStatusOptions } from "@shipments/types";
-
-/** @import { ShipmentStatus } from "@shipments/types" */
+import {
+	ShipmentSchema,
+	ShipmentStatusOptions,
+	type ShipmentStatus,
+} from "@shipments/types";
 
 const database = new DatabaseSync(":memory:");
 
@@ -40,8 +42,7 @@ export const close = () => {
 	database.close();
 };
 
-/** @param {ShipmentStatus} status */
-export const getByStatus = (status) => {
+export const getByStatus = (status: ShipmentStatus) => {
 	const query = database.prepare("SELECT * FROM shipments WHERE status = ?");
 	return ShipmentSchema.array().parse(query.all(status));
 };

@@ -53,15 +53,15 @@ goals, ready to serve as the example for every other frontend.
         mount. Compose mounts the repo with a volume per `node_modules`.
         Storybook runs as a non-root user. Compose services renamed `ui-vue`
         and `ui-vue-test-watch`.
-- [ ] 2. **Formatting, linting, typing.**
+- [x] 2. **Formatting, linting, typing.**
   - [x] `.editorconfig`: tabs (2 wide), LF, UTF-8, a final newline, trailing
         whitespace trimmed; spaces in YAML, `package.json` and Markdown;
         trailing whitespace kept in Markdown.
   - [x] Prettier as the formatter, run over the whole repo in one
         formatting-only commit.
-  - [ ] Linters for scripts and CSS.
-  - [ ] A type check in every package, run from the root.
-        **Decide:** TypeScript or JSDoc for the API.
+  - [x] ESLint and Stylelint for scripts and CSS.
+  - [x] A type check in every package, run from the root. The API and the
+        shared types are TypeScript, run by Node without a build step.
 - [ ] 3. **Naming.** One `Sd` prefix for components, files, CSS classes and
       tokens (`SdTable`, `.sd-table`, `sd-table__row`, `--sd-color-…`).
       `add-component` follows, and keeps the exports in
