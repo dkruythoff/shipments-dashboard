@@ -66,8 +66,10 @@ goals, ready to serve as the example for every other frontend.
       tokens (`SdTable`, `.sd-table`, `sd-table__row`, `--sd-color-…`).
       `add-component` follows, and keeps the exports in
       `components/index.ts` sorted alphabetically.
-- [ ] 4. **Test strategy.** What each level of the test pyramid covers, where
-      it runs and with which tools. **Decide:** the integration test setup.
+- [x] 4. **Test strategy.** What each level of the test pyramid covers, where
+      it runs and with which tools: [docs/testing.md](docs/testing.md).
+      Integration tests in three kinds: API in-process, contract, app views
+      with a stubbed API layer.
 - [ ] 5. **Library cleanup.** Table API, row keys, navigation as real links
       with an optional router hook, typed slots. **Decide:** the table API.
 - [ ] 6. **API growth.** A richer data model, with filtering as the way to

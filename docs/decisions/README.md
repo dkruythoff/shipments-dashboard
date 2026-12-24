@@ -15,6 +15,8 @@ decision gets a record here.
   accepted
 - [0005. One `Sd` namespace for components, classes and
   tokens](0005-sd-namespace.md): accepted
+- [0006. Integration tests in three kinds](0006-integration-tests.md):
+  accepted
 
 ## Format
 
