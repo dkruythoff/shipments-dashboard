@@ -1,1 +1,1 @@
-export * from "./Shipments";
+export * from "./ViewShipments";

@@ -3,7 +3,7 @@ import {
 	createWebHistory,
 	type RouteRecordRaw,
 } from "vue-router";
-import { Shipments } from "../views";
+import { ViewShipments } from "../views";
 
 const routes: RouteRecordRaw[] = [
 	{
@@ -12,7 +12,7 @@ const routes: RouteRecordRaw[] = [
 		children: [
 			{
 				path: "shipments",
-				component: Shipments,
+				component: ViewShipments,
 			},
 		],
 	},

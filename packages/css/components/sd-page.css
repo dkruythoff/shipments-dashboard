@@ -1,0 +1,5 @@
+.sd-page__main {
+	background-color: var(--sd-color-surface);
+	height: 100%;
+	padding: var(--sd-space-4);
+}

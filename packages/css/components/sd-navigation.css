@@ -1,0 +1,34 @@
+.sd-navigation {
+	background-color: var(--sd-color-navy-800);
+	min-height: 100%;
+	list-style: none;
+}
+
+.sd-navigation__item > * {
+	display: block;
+	height: 100%;
+	width: 100%;
+	padding-inline: 2rem;
+	padding-block: 1rem;
+	background-color: transparent;
+
+	border-width: 0 0 0 0.5rem;
+	border-style: solid;
+	border-color: transparent;
+
+	background-color: var(--sd-color-navy-800);
+	color: var(--sd-color-navy-100);
+
+	font-weight: 500;
+	font-size: var(--sd-font-size-base);
+	text-align: start;
+	text-decoration: none;
+}
+
+.sd-navigation__item--active > * {
+	border-left-color: var(--sd-color-accent);
+}
+
+.sd-navigation__item:hover:not(.sd-navigation__item--active) > * {
+	background-color: var(--sd-color-navy-600);
+}

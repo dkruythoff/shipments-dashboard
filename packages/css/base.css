@@ -7,10 +7,10 @@
 }
 
 body {
-	font-family: var(--font-sans);
-	font-size: var(--font-size-base);
-	background: var(--color-surface);
-	color: var(--color-navy-900);
+	font-family: var(--sd-font-sans);
+	font-size: var(--sd-font-size-base);
+	background: var(--sd-color-surface);
+	color: var(--sd-color-navy-900);
 	line-height: 1.5;
 	-webkit-font-smoothing: antialiased;
 }

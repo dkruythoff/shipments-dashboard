@@ -23,12 +23,12 @@ Use the component generator to scaffold a new component:
 
 ## Components
 
-- **vHeader** — page header element
-- **vLayout** — page layout with header, aside, and main slots
-- **vNavigation** — sidebar navigation supporting links and actions
-- **vPage** — full page composition combining vLayout and vNavigation
-- **vPageShipmentsList** — page variant displaying a shipments table
-- **vTable** — data table with optional head and foot sections
+- **SdHeader** — page header element
+- **SdLayout** — page layout with header, aside, and main slots
+- **SdNavigation** — sidebar navigation supporting links and actions
+- **SdPage** — full page composition combining SdLayout and SdNavigation
+- **SdPageShipmentsList** — page variant displaying a shipments table
+- **SdTable** — data table with optional head and foot sections
 
 ## Testing
 

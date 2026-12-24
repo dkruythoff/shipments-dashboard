@@ -13,6 +13,8 @@ decision gets a record here.
   accepted
 - [0004. TypeScript on Node, no build step](0004-typescript-on-node.md):
   accepted
+- [0005. One `Sd` namespace for components, classes and
+  tokens](0005-sd-namespace.md): accepted
 
 ## Format
 

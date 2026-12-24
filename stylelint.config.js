@@ -1,5 +1,7 @@
 // One part of a BEM name: lowercase words joined by single hyphens.
 const word = "[a-z][a-z0-9]*(?:-[a-z0-9]+)*";
+// Everything the project ships lives in the `sd-` namespace.
+const namespace = "sd-";
 
 export default {
 	extends: ["stylelint-config-standard"],
@@ -15,10 +17,14 @@ export default {
 			true,
 			{ ignoreShorthands: ["grid-template"] },
 		],
+		"custom-property-pattern": [
+			`^${namespace}${word}$`,
+			{ message: `Expected a custom property named --${namespace}…` },
+		],
 		"import-notation": "string",
 		"selector-class-pattern": [
-			`^${word}(?:__${word})?(?:--${word})?$`,
-			{ message: "Expected a BEM class name (block__element--modifier)" },
+			`^${namespace}${word}(?:__${word})?(?:--${word})?$`,
+			{ message: `Expected a BEM class: ${namespace}block__element--modifier` },
 		],
 	},
 };

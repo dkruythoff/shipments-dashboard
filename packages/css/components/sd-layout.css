@@ -1,0 +1,32 @@
+.sd-layout {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto auto 1fr;
+	grid-template-areas: "header" "aside" "main";
+
+	margin: 0;
+	padding: 0;
+
+	& > header {
+		grid-area: header;
+	}
+
+	& > aside {
+		grid-area: aside;
+	}
+
+	& > main {
+		grid-area: main;
+		overflow: auto;
+	}
+}
+
+@media screen and (width >= 412.5px) {
+	.sd-layout {
+		grid-template-columns: var(--sd-nav-width) 1fr;
+		grid-template-rows: auto 1fr;
+		grid-template-areas: "header header" "aside main";
+
+		min-height: 100vh;
+	}
+}
