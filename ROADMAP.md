@@ -97,3 +97,6 @@ goals, ready to serve as the example for every other frontend.
 - **Metaframeworks.** Nuxt, Next.js and SvelteKit on top of the existing
   components. Effort and order are weighed first.
 - **Other backends.** The API recreated in other languages or runtimes.
+- **Native custom elements.** Low priority. An experiment in how far custom
+  elements get without a framework, dependencies or a build step: light DOM,
+  taking over server-rendered HTML. Stopping there is a valid outcome.
